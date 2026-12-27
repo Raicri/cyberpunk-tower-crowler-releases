@@ -1,12 +1,28 @@
 # CYBERPUNK TOWER CROWLER
 
-**0.26.0 · Godot 4.6.3 · Solo and two-player online co-op**
+**0.27.0 · Godot 4.6.3 · Solo and two-player online co-op**
 
 [**Download the Windows game without signing in**](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases/latest/download/Cyberpunk-Tower-Crowler-Windows.zip) · [All versions and patch notes](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases)
 
 The first link always downloads the latest Windows release from GitHub. Extract both files into the same folder and run **Cyberpunk-Tower-Crowler.exe**. Both players need the same version for co-op.
 
 The [development archive](https://github.com/Raicri/cyberpunk-tower-crowler/releases) and game project remain private. Public release tags point to an empty Git history with no project files.
+
+## Dead Signal · The Missing Frame
+
+Seventeen employees clocked in. The security camera lost one second. When the picture came back, the room was still full. The incident report lists no survivors.
+
+In **0.27.0**, walk up to the monitor in **F10 → Dead Signal → Neon → Clear**. Press **E** or **View**, select **Reconstruct** and confirm with **Enter** or **A**. Look for three broken frames. Keep track of where everyone was standing.
+
+![Seventeen employees on the security feed in Neon Surgery](campanha/v0.27.0/Missing-Frame.png)
+
+**From the devlog** · We wanted two friends in the same room to disagree about what they saw. The reconstruction tracks where both heroes are looking. Try standing back to back after the second memory. Then turn away together. If a private message appears, ask your partner to read theirs out loud.
+
+The Editor can record your attacks and play them back against you. At 10% health he offers a choice. Each participant decides independently. The six files you recover in Campaign stay in your profile across runs.
+
+![Daigo faces the Editor during Fast Forward in the Industrial district](campanha/v0.27.0/Editor.png)
+
+[Controls and outcomes](arena/README.md#dead-signal) · [4,000 routes and 2,160 combat trials](campanha/v0.27.0/README.md)
 
 ## Corrupted Shrine
 
@@ -52,9 +68,9 @@ In Campaign, each hero gets a personal selection and wallet. The seller remember
 
 ## Underground Events
 
-Open **Event Lab** from the title screen with F10 or RT. Try **Dead Signal** in Neon with the Combat condition. Defeat the guard, step onto the glowing badge and press E or View. You can also click the prompt. Switch districts to read the other transmission.
+Open **Event Lab** from the title screen with F10 or RT. Try **Bounty Board** in Neon with the Combat condition. Defeat the guard, step onto the glowing badge and press E or View. You can also click the prompt. Switch districts to read the other transmission.
 
-Seven stations now appear across the ordinary streets. Explore separately in co-op and return to finish a team link. The Black Market offers trading and a heist. The Fight Club hosts five rounds of optional combat. Dr. Suture offers six hero-specific grafts. Kagami offers three cursed masks. The other three rooms currently provide transmissions and retain link records.
+Seven stations now appear across the ordinary streets. Explore separately in co-op and return to finish a team link. The Black Market offers trading and a heist. The Fight Club hosts five rounds of optional combat. Dr. Suture offers six hero-specific grafts. Kagami offers three cursed masks. Dead Signal lets you reconstruct a missing second of security footage. Bounty Board and Weapon Forge provide transmissions and retain link records.
 
 [Controls and generation settings](arena/README.md#underground-events) · [Test results and extension guide](campanha/v0.22.0/README.md)
 
@@ -199,7 +215,7 @@ These are the default settings.
 
 Watch the enemy wind up. Ground warnings appear during the last 60% of the windup. A broken guard leaves a regular enemy stunned for one second, and the guard stays down. A regular dash takes 62 ticks to recharge at 60 ticks per second.
 
-Use version 0.26.0 on both PCs for protocol 35. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
+Use version 0.27.0 on both PCs for protocol 36. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
 
 In **Campaign**, the host can choose **Normal** or **One Revive** below **Host Co-op** with the mouse, F5 or R3. Normal gives each hero two revives by default. One Revive grants one per hero for the whole run. Check the lobby before confirming Ready. A reconnect keeps the current reserves, and a fresh run in the same room keeps the rule.
 
