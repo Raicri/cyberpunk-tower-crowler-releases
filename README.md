@@ -1,12 +1,40 @@
 # CYBERPUNK TOWER CROWLER
 
-**0.29.0 · Godot 4.6.3 · Solo and two-player online co-op**
+**0.30.0 · Godot 4.6.3 · Solo and two-player online co-op**
 
 [**Download the Windows game without signing in**](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases/latest/download/Cyberpunk-Tower-Crowler-Windows.zip) · [All versions and patch notes](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases)
 
 The first link always downloads the latest Windows release from GitHub. Extract both files into the same folder and run **Cyberpunk-Tower-Crowler.exe**. Both players need the same version for co-op.
 
 The [development archive](https://github.com/Raicri/cyberpunk-tower-crowler/releases) and game project remain private. Public release tags point to an empty Git history with no project files.
+
+## Counterplay · Global balance
+
+**0.30.0** · That Bulwark just missed you with its hammer. You have half a second and one shot left. Spend it on the shield or dash behind him and take some health back?
+
+![Daigo prepares to strike an open Bulwark while Roxy charges a shot across Cinder Yard](campanha/v0.30.0/Counter.png)
+
+Look for the mint **OPEN** timer. A direct hit during the first **0.6 seconds** of recovery deals **25% more damage**. A quick recovery can cut that window short. A parry or a guard break gives you the stronger **EXPOSED** opening.
+
+Finish a street enemy with your weapon during either window to recover **8 HP solo** or **4 HP each** if you fight together in the same room. Elites count. Copies, passive kills, ring opponents and bosses stay out of the healing loop. In co-op you still deal 67% damage each. Ordinary enemies now have 24% more health and 10% more guard than in solo play.
+
+### Floor 05 · Turn the factory against Briggs
+
+![Daigo winds up at the glowing core while Roxy covers him in the Foundry](campanha/v0.30.0/Open-Core.png)
+
+We kept Briggs's health. We changed how much of it you can take away with one good decision. Line up two clean crashes and the first phase is nearly over. A press hit takes half of phase two. Later, Daigo can risk getting close for **3.45×** damage on the lit side. Roxy can set up the overload from across the room.
+
+### Floor 10 · Read the real dash
+
+![The final Split Signal on the rooftop with the remaining neural seals visible](campanha/v0.30.0/Split.png)
+
+Kain has **4,750 HP solo** and **6,100 in co-op**. Three clean parries can push him into Neural Overload for double damage. When a seal turns his health gold, save your next heavy for Split Signal. He starts the next chance to break a seal sooner if you have already reached the health limit.
+
+### A shorter route through the side fights
+
+Mammoth has less health and pays more Hype for a parry or perfect dodge. On a bounty, watch for the gold damage indicator. Catch Silk at the end of Reel In, interrupt Gravedigger's repair or send a round back through the Hound's visor. Each target has a different opening.
+
+We tested the two versions on the same 50 maps for each of four play styles and three party choices, from the first street to a win or a wipe. That makes **1,200 simulated climbs** in the final comparison. The pilots keep their wounds, revives and chips across floors. They skip optional encounters, which we tested separately.
 
 ## Weapon Forge · The Last Blacksmith
 
@@ -240,9 +268,9 @@ Code rooms use the [public nohub and noray test services](https://foxssake.githu
 
 Take the lift from Cinder Yard to The Foundry. Lure a charge into a powered generator, turn the hydraulic press against Briggs and cut off the technician's repairs.
 
-In phase 3, Briggs pursues you quickly between attacks. He plants his feet as he winds up. Watch for Stampede and keep moving as he swings the chain. Demolition has up to three swings, with a slow, heavy finish. Watch for the hook if your partner is far away. Every completed sequence leaves an extra 0.3 seconds to hit the glowing core for 2.3× damage or rescue your partner.
+In phase 3, Briggs pursues you quickly between attacks. He plants his feet as he winds up. Watch for Stampede and keep moving as he swings the chain. Demolition has up to three swings, with a slow, heavy finish. Watch for the hook if your partner is far away. Every completed sequence leaves an extra 0.3 seconds to rescue your partner or hit the glowing core for 2.3× damage, rising to 3.45× on direct katana hits.
 
-When phase 4 begins you have 45 seconds left. Parry or interrupt him to turn the orange core gold and deal double damage during the stun.
+When phase 4 begins you have 45 seconds left. Parry or interrupt him to turn the orange core gold. During the stun, hit it from any angle for 2.5× damage or 3.75× with a direct katana hit.
 
 For practice, select **Boss Trial** with **F3** on the title screen. Use **F5**, **R3** or the [Invincible switch](previas/Invincible.png) before starting solo or hosting. Both heroes can die, revive and keep fighting as often as needed. Trial rewards stay separate from the campaign save.
 
@@ -252,7 +280,7 @@ The [0.11.1 gameplay clip](previas/Briggs-0.11.1.mp4) shows selected attacks fro
 
 ## Balance Lab
 
-From the title screen, use **F2** or **X** on a controller. You can also launch the game with `-- --balance`. Tune 740 settings across both heroes, enemies, combat, tower rules and underground events. Weapon Forge controls the price, strike timing and both finish bonuses. Bounty Board has 27 controls covering Open Season, payouts, the perfect bonus, duo health and each target’s stats. Kain has 27 entries covering health, pace, damage, overloads and rescues. Select an enemy to change its stats. District 01 interpolates between the first and fourth floors. District 02 uses five independent profiles, increasing movement speed and shortening recovery as you climb.
+From the title screen, use **F2** or **X** on a controller. You can also launch the game with `-- --balance`. Tune 745 settings across both heroes, enemies, combat, tower rules and underground events. Weapon Forge controls the price, strike timing and both finish bonuses. Bounty Board has 27 controls covering Open Season, payouts, the perfect bonus, duo health and each target’s stats. Kain has 27 entries covering health, pace, damage, overloads and rescues. Select an enemy to change its stats. District 01 interpolates between the first and fourth floors. District 02 uses five independent profiles, increasing movement speed and shortening recovery as you climb.
 
 - Search across tabs and compare overrides with **Changes**. Select a value to enter a number. Durations use seconds and round to whole ticks at 60 Hz.
 - Choose **Save & close** to use your settings next time. Use **Copy** and **Paste** to exchange a JSON profile. In co-op the host sets the rules for the room. Guests keep their local profiles.
@@ -271,7 +299,7 @@ These are the default settings.
 
 Watch the enemy wind up. Ground warnings appear during the last 60% of the windup. A broken guard leaves a regular enemy stunned for one second, and the guard stays down. A regular dash takes 62 ticks to recharge at 60 ticks per second.
 
-Use version 0.29.0 on both PCs for protocol 38. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
+Use version 0.30.0 on both PCs for protocol 39. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
 
 In **Campaign**, the host can choose **Normal** or **One Revive** below **Host Co-op** with the mouse, F5 or R3. Normal gives each hero two revives by default. One Revive grants one per hero for the whole run. Check the lobby before confirming Ready. A reconnect keeps the current reserves, and a fresh run in the same room keeps the rule.
 
