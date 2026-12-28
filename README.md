@@ -1,12 +1,40 @@
 # CYBERPUNK TOWER CROWLER
 
-**0.27.0 · Godot 4.6.3 · Solo and two-player online co-op**
+**0.28.0 · Godot 4.6.3 · Solo and two-player online co-op**
 
 [**Download the Windows game without signing in**](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases/latest/download/Cyberpunk-Tower-Crowler-Windows.zip) · [All versions and patch notes](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases)
 
 The first link always downloads the latest Windows release from GitHub. Extract both files into the same folder and run **Cyberpunk-Tower-Crowler.exe**. Both players need the same version for co-op.
 
 The [development archive](https://github.com/Raicri/cyberpunk-tower-crowler/releases) and game project remain private. Public release tags point to an empty Git history with no project files.
+
+## Most Wanted · Bounty Board
+
+Roxy looks up at the third poster. It has her face on it.
+
+> **Roxy** “Wait. That’s all I’m worth?”
+>
+> **Daigo** “Yesterday, it was half.”
+>
+> **Roxy** “I’m making progress.”
+
+In **0.28.0**, a board offers three contracts. Agree on one with your partner, then follow the lead through the streets. Each of you earns 60–120 Credits. A perfect job adds 50% to both payouts.
+
+![A live feed replaces the third poster on a co-op board in Neon](campanha/v0.28.0/Most-Wanted.png)
+
+**Rivet** runs for the drop. Hit him hard when he hands over the case. **Switch** sends out two doubles. Look down at the footprints before you fire. **Gravedigger** reboots the dead. **Silk** pulls you into razor wire. **Jackpot** steals a skill, then gives you a reason to kill him before you get it back.
+
+![Rivet, Switch, Gravedigger, Silk, Jackpot and The Hound in a staged lineup](campanha/v0.28.0/Fugitives.png)
+
+The sixth hunter comes to you. Sign **Open Season** and listen for two clicks. The second locks the rifle. You have 0.4 seconds to dodge, get a tank between you and the muzzle, or parry the shot back through **The Hound**’s visor. You can step in front of your partner and do it for them.
+
+![Daigo reflects a sniper round into The Hound’s visor in Neon](campanha/v0.28.0/Open-Season.png)
+
+**Try the reverse bounty.** Choose **F10 → Bounty Board → Neon → Clear**. Walk to the terminal, press **E**, then **Tab → 3 → Enter → Enter**. On a controller use **RT** for Event Lab, **View** at the terminal, **Y** for the second set of posters, then select the third and press **A** twice.
+
+**The Blacklist** keeps each criminal’s identity, story, takedowns, best time and perfect jobs. Open your hero file on the title screen with **I → K** or **Y → RB**. Only campaign wins count.
+
+Across 4,000 generated climbs, 3,237 had a board and 821 offered Open Season. Following a route can leave a board undiscovered. In 2,160 isolated fights, the pilots averaged 35 seconds per contract. In another 2,304 street fights, target priority made the biggest difference. With a squad still alive, the injured pilots collected 554 of 576 bounties by clearing the squad first and 276 by chasing the fugitive first.
 
 ## Dead Signal · The Missing Frame
 
@@ -68,9 +96,9 @@ In Campaign, each hero gets a personal selection and wallet. The seller remember
 
 ## Underground Events
 
-Open **Event Lab** from the title screen with F10 or RT. Try **Bounty Board** in Neon with the Combat condition. Defeat the guard, step onto the glowing badge and press E or View. You can also click the prompt. Switch districts to read the other transmission.
+Open **Event Lab** from the title screen with F10 or RT. Try **Weapon Forge** in Neon with the Combat condition. Defeat the guard, step onto the glowing badge and press E or View. You can also click the prompt. Switch districts to read the other transmission.
 
-Seven stations now appear across the ordinary streets. Explore separately in co-op and return to finish a team link. The Black Market offers trading and a heist. The Fight Club hosts five rounds of optional combat. Dr. Suture offers six hero-specific grafts. Kagami offers three cursed masks. Dead Signal lets you reconstruct a missing second of security footage. Bounty Board and Weapon Forge provide transmissions and retain link records.
+Seven stations now appear across the ordinary streets. Explore separately in co-op and return to finish a team link. The Black Market offers trading and a heist. The Fight Club hosts five rounds of optional combat. Dr. Suture offers six hero-specific grafts. Kagami offers three cursed masks. Dead Signal lets you reconstruct a missing second of security footage. The Bounty Board posts contracts for six criminals. Weapon Forge provides transmissions and retains link records.
 
 [Controls and generation settings](arena/README.md#underground-events) · [Test results and extension guide](campanha/v0.22.0/README.md)
 
@@ -196,7 +224,7 @@ The [0.11.1 gameplay clip](previas/Briggs-0.11.1.mp4) shows selected attacks fro
 
 ## Balance Lab
 
-From the title screen, use **F2** or **X** on a controller. You can also launch the game with `-- --balance`. Tune 703 settings across both heroes, enemies, combat, tower rules, events, the Market, Fight Club, Surgeon and Shrine. Kain has 27 entries covering health, pace, damage, overloads and rescues. Select an enemy to change its stats. District 01 interpolates between the first and fourth floors. District 02 uses five independent profiles, increasing movement speed and shortening recovery as you climb.
+From the title screen, use **F2** or **X** on a controller. You can also launch the game with `-- --balance`. Tune 736 settings across both heroes, enemies, combat, tower rules and underground events. Bounty Board has 27 controls covering Open Season, payouts, the perfect bonus, duo health and each target’s stats. Kain has 27 entries covering health, pace, damage, overloads and rescues. Select an enemy to change its stats. District 01 interpolates between the first and fourth floors. District 02 uses five independent profiles, increasing movement speed and shortening recovery as you climb.
 
 - Search across tabs and compare overrides with **Changes**. Select a value to enter a number. Durations use seconds and round to whole ticks at 60 Hz.
 - Choose **Save & close** to use your settings next time. Use **Copy** and **Paste** to exchange a JSON profile. In co-op the host sets the rules for the room. Guests keep their local profiles.
@@ -215,7 +243,7 @@ These are the default settings.
 
 Watch the enemy wind up. Ground warnings appear during the last 60% of the windup. A broken guard leaves a regular enemy stunned for one second, and the guard stays down. A regular dash takes 62 ticks to recharge at 60 ticks per second.
 
-Use version 0.27.0 on both PCs for protocol 36. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
+Use version 0.28.0 on both PCs for protocol 37. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
 
 In **Campaign**, the host can choose **Normal** or **One Revive** below **Host Co-op** with the mouse, F5 or R3. Normal gives each hero two revives by default. One Revive grants one per hero for the whole run. Check the lobby before confirming Ready. A reconnect keeps the current reserves, and a fresh run in the same room keeps the rule.
 
