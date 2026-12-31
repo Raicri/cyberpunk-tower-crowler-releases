@@ -1,12 +1,56 @@
 # CYBERPUNK TOWER CROWLER
 
-**0.30.1 · Godot 4.6.3 · Solo and two-player online co-op**
+**0.31.0 · Godot 4.6.3 · Solo and two-player online co-op**
 
 [**Download the Windows game without signing in**](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases/latest/download/Cyberpunk-Tower-Crowler-Windows.zip) · [All versions and patch notes](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases)
 
 The first link always downloads the latest public Windows release from GitHub. Extract both files into the same folder and run **Cyberpunk-Tower-Crowler.exe**. Both players need the same version for co-op.
 
 The [development archive](https://github.com/Raicri/cyberpunk-tower-crowler/releases) and game project remain private. Public release tags point to an empty Git history with no project files.
+
+## The Ivory Garden · 0.31.0
+
+Kain falls. The lift opens on a moonlit garden. On the other side of the water, a swordsman in a white mask waits for you to swing first.
+
+Choose **Continue to Floor 11** to bring your build into the third district. Your party keeps its chips, forge work, grafts, pacts and remaining revives. A teammate who ran out of lives can keep watching.
+
+![Daigo and Roxy meet the Magistrate and Talon beneath the lanterns of Imperial Sanctuary](campanha/v0.31.0/Guard.png)
+
+### Four streets, six guards
+
+| Floor | First encounter | What to watch |
+| --- | --- | --- |
+| 11 · Marble Gates | Talon and Needle | The third sword cut lands late. The arrow comes back. |
+| 12 · Silent Courtyard | Bastion | Find a way around the shield wall or punch through with plasma. |
+| 13 · Sakura Heights | Origami and Widow | Destroy the paper cranes. Keep moving after Widow lands. |
+| 14 · Imperial Sanctuary | Magistrate | Break the command by killing its source. His parry faces forward. |
+
+Stop at the entrance to **Sakura Heights** for a moment. Roxy has found a photograph of Daigo, taken before his hair turned white.
+
+![Roxy finds an old photograph of Daigo and a young lieutenant in Sakura Heights](campanha/v0.31.0/Photograph.png)
+
+All seven underground events can appear in the garden. The Fight Club has its own ring here. The lacquered chests and medicine bottles follow the same reward and healing rules as the other districts. Clear a street to revisit earlier stops, including locked vaults you couldn't afford the first time.
+
+![The Fight Club entrance in the Ivory Garden](campanha/v0.31.0/Fight-Club.png)
+
+### Floor 15 · Rei Arakawa, The White Crane
+
+Daigo taught her how to use a sword. For the first three phases, she leaves it sheathed.
+
+- **The Ceremony** opens with returning razor petals. Crossed fans mean Rei is waiting for you to hit her.
+- **The Moving Palace** turns shifting walls into mirrors. Line up a reflected beam with Rei, then break the wall before it crushes you.
+- **Broken Wings** gives the six drones numbered orders. Pass the mark to a teammate or ground it at a pillar when alone. A drone caught in another drone’s attack loses its turn.
+- **A Student’s Promise** begins when the music stops. Watch her sword hand for the moves she learned from Daigo.
+
+![The six wing drones take their places as a marked Roxy prepares to pass Royal Decree](campanha/v0.31.0/Orders.png)
+
+For a quick fight, choose **Boss Trial → 15 Rei**. **F8** or **RB** changes the boss. **F7** opens the test build and **F5** enables unlimited revives. **Elite Lab** has all six guards. In **Event Lab**, select **Ivory Garden** to see a room without starting a campaign. Online partners both need **0.31.0**.
+
+### How long is the climb?
+
+We timed parties that started at floor 01, defeated Kain and reached Rei. The 937 arrivals averaged **4 min 59 s** from the start of floor 11 to the entrance of floor 15. Daigo averaged 5 min 13 s, Roxy 4 min 46 s, and the pair 4 min 57 s. Rei’s fight has its own clock.
+
+The pilots carried the skills, forge upgrades and remaining lives they earned along the way. Active heroes entered Marble Gates with an average of **2.90 skills**. These are automated playtests with a mix of direct routes and exploration. Taking on optional fights or stopping to read can make your visit longer.
 
 ## Street health · 0.30.1
 
@@ -202,7 +246,7 @@ Windows players should extract the whole ZIP and keep the EXE and PCK together. 
 
 ![Daigo and Roxy face Kain and his three holograms in Neon Surgery](previas/Kain/Split-Signal.png)
 
-Open [arena/project.godot](arena/project.godot) in Godot 4.6.3 and press F5. Choose **Campaign** to climb both districts and all ten floors, **Boss Trial** to face Briggs or Kain directly or **Arena** to practice. Switch heroes with A and D and open a profile with I. On a controller, use the D-pad and Y.
+Open [arena/project.godot](arena/project.godot) in Godot 4.6.3 and press F5. Choose **Campaign** to climb all three districts and fifteen floors, **Boss Trial** to face Briggs, Kain or Rei directly or **Arena** to practice. Switch heroes with A and D and open a profile with I. On a controller, use the D-pad and Y.
 
 ## Daigo's katana and second dash
 
@@ -244,11 +288,11 @@ Scope introduces the first fight in Rain Market. Watch for steam jets and live g
 
 ### Open rooms
 
-Every new Campaign run builds eight street maps with 8–12 rooms each. Follow the arrows or take a side route to a green cross. There can be zero, one or two medkits. Enter a room once to alert its squad. Enemies can follow you across bridges and around corners. Split up and each camera follows its own hero.
+Every new Campaign run builds twelve street maps with 8–12 rooms each. Follow the arrows or take a side route to a green cross. There can be zero, one or two medkits. Enter a room once to alert its squad. Enemies can follow you across bridges and around corners. Split up and each camera follows its own hero.
 
 ![Two alerted enemies are still pursuing the team at the lift](previas/Routes/Pursuit.png)
 
-The lift starts open. Kill the enemies pursuing either hero and stand on it together for a quarter of a second. You can leave entire wings unexplored. After a lethal hit with no revives left, watch your partner climb and make their own Black Box choices. The team must still beat both bosses.
+The lift starts open. Kill the enemies pursuing either hero and stand on it together for a quarter of a second. You can leave entire wings unexplored. After a lethal hit with no revives left, watch your partner climb and make their own Black Box choices. The team must still beat all three bosses.
 
 Your local profile keeps your best floor and scroll balance when you switch heroes, hosts or runs. Scrolls start at zero. A scroll chest credits each active player separately. Five scrolls buy personal access to a legendary vault for this run. Reaching the end of the current demo leaves tower completion locked.
 
@@ -286,7 +330,7 @@ The [0.11.1 gameplay clip](previas/Briggs-0.11.1.mp4) shows selected attacks fro
 
 ## Balance Lab
 
-From the title screen, use **F2** or **X** on a controller. You can also launch the game with `-- --balance`. Tune 747 settings across both heroes, enemies, combat, tower rules and underground events. Weapon Forge controls the price, strike timing and both finish bonuses. Bounty Board has 27 controls covering Open Season, payouts, the perfect bonus, duo health and each target’s stats. Kain has 27 entries covering health, pace, damage, overloads and rescues. Select an enemy to change its stats. District 01 interpolates between the first and fourth floors. District 02 uses five independent profiles, increasing movement speed and shortening recovery as you climb.
+From the title screen, use **F2** or **X** on a controller. You can also launch the game with `-- --balance`. Tune 864 settings across both heroes, enemies, combat, tower rules and underground events. Weapon Forge controls the price, strike timing and both finish bonuses. Bounty Board has 27 controls covering Open Season, payouts, the perfect bonus, duo health and each target’s stats. Kain has 27 entries covering health, pace, damage, overloads and rescues. Select an enemy to change its stats. District 01 interpolates between the first and fourth floors. District 02 uses five independent profiles, increasing movement speed and shortening recovery as you climb. Choose **11 – 15** above the hero list to edit the six members of the Ivory Guard and Rei.
 
 - Search across tabs and compare overrides with **Changes**. Select a value to enter a number. Durations use seconds and round to whole ticks at 60 Hz.
 - Choose **Save & close** to use your settings next time. Use **Copy** and **Paste** to exchange a JSON profile. In co-op the host sets the rules for the room. Guests keep their local profiles.
@@ -305,7 +349,7 @@ These are the default settings.
 
 Watch the enemy wind up. Ground warnings appear during the last 60% of the windup. A broken guard leaves a regular enemy stunned for one second, and the guard stays down. A regular dash takes 62 ticks to recharge at 60 ticks per second.
 
-Use version 0.30.1 on both PCs for protocol 40. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
+Use version 0.31.0 on both PCs for protocol 41. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
 
 In **Campaign**, the host can choose **Normal** or **One Revive** below **Host Co-op** with the mouse, F5 or R3. Normal gives each hero two revives by default. One Revive grants one per hero for the whole run. Check the lobby before confirming Ready. A reconnect keeps the current reserves, and a fresh run in the same room keeps the rule.
 
