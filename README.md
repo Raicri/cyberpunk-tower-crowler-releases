@@ -1,12 +1,42 @@
 # CYBERPUNK TOWER CROWLER
 
-**0.34.1 · Godot 4.6.3 · Solo and two-player online co-op**
+**0.34.2 · Godot 4.6.3 · Solo and two-player online co-op**
 
 [**Download the Windows game without signing in**](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases/latest/download/Cyberpunk-Tower-Crowler-Windows.zip) · [All versions and patch notes](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases)
 
 The first link always downloads the latest public Windows release from GitHub. Extract both files into the same folder and run **Cyberpunk-Tower-Crowler.exe**. Both players need the same version for co-op.
 
 The [development archive](https://github.com/Raicri/cyberpunk-tower-crowler/releases) and game project remain private. Public release tags point to an empty Git history with no project files.
+
+## Bring Them Home · 0.34.2
+
+The lift is open. Your partner has 12 HP. Do you head straight for the boss, or take the side passage in search of a green cross?
+
+### A reason to take the long way
+
+Enter a new street with both heroes alive and you get one extra chance to find a **small medkit** if there’s room for one. The roll starts at **18% on floor 01** and rises by two percentage points per floor to **44% on floor 14**. Look off the shortest path first. A street still holds at most two kits. Each one heals both living heroes for up to half their max HP. Returning to a floor preserves what you left there.
+
+If your partner is out of lives, the team gets **one guaranteed Second Heart offer per run** on the first eligible Black Market reroll. Save enough to pay for both the reroll and the Heart. With the first reroll that’s 25 + 350 Credits. You still choose whether to buy it and who receives it. An existing or sold Heart in your stock leaves the guarantee for another opportunity.
+
+Co-op damage stays at **67%** even with one hero left. Solo supplies, boss health and arena medkits stay the same.
+
+### Two attacks to watch
+
+![Roxy stands in Scope’s locked beam with arrows pointing to either side](campanha/v0.34.2/Scope.png)
+
+**Scope** tracks you while the laser is dashed. When the beam turns solid and **LOCKED** appears, move sideways. The arrows show the way out.
+
+![The leading edge of Bastion’s wall turns cyan as it reaches Daigo](campanha/v0.34.2/Bastion.png)
+
+**Bastion** now marks the leading edge of the moving wall. It turns cyan when a parry can catch the hit at your position. Check your cooldown before committing.
+
+### Fixes
+
+- Both players arrive together after voting to revisit a cleared street in the Ivory Garden, even when the next street is only partially cleared.
+- Roxy waits for a fresh attack press after a restart or resume.
+- The Corrupted Shrine remembers new deaths to Rei, the Editor and all six Bounty Board targets. The guide after Rei points to the Ivory Garden.
+
+Install **0.34.2** on both PCs for online play. This update uses protocol **46**.
 
 ## Second Heart · 0.34.1
 
@@ -484,7 +514,7 @@ These are the default settings.
 
 Watch the enemy wind up. Ground warnings appear during the last 60% of the windup. A broken guard leaves a regular enemy stunned for one second, and the guard stays down. A regular dash takes 62 ticks to recharge at 60 ticks per second.
 
-Use version 0.34.1 on both PCs for protocol 45. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
+Use version 0.34.2 on both PCs for protocol 46. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
 
 In **Online Co-op**, the host can choose **Normal** or **One Revive** with the mouse, F5 or Y. In the development build, use F5 or R3 below **Host Co-op**. Normal gives each hero two revives by default. One Revive grants one per hero for the whole run. Check the lobby before confirming Ready. A reconnect keeps the current reserves, and a fresh run in the same room keeps the rule.
 
