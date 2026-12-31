@@ -1,12 +1,44 @@
 # CYBERPUNK TOWER CROWLER
 
-**0.32.0 · Godot 4.6.3 · Solo and two-player online co-op**
+**0.33.0 · Godot 4.6.3 · Solo and two-player online co-op**
 
 [**Download the Windows game without signing in**](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases/latest/download/Cyberpunk-Tower-Crowler-Windows.zip) · [All versions and patch notes](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases)
 
 The first link always downloads the latest public Windows release from GitHub. Extract both files into the same folder and run **Cyberpunk-Tower-Crowler.exe**. Both players need the same version for co-op.
 
 The [development archive](https://github.com/Raicri/cyberpunk-tower-crowler/releases) and game project remain private. Public release tags point to an empty Git history with no project files.
+
+## Last Car · 0.33.0
+
+At 05:55, a lift that has been dead for years gets a call from upstairs.
+
+![Roxy finds a way into the foundry at the start of Last Car](campanha/v0.33.0/LastCar.png)
+
+### Two ways to hear the story
+
+Stay still at the start of floors 01 and 06 to watch the district open. Move whenever you like. The camera gives you the floor immediately. The other streets have shorter exchanges over the live game. Play as Daigo, play as Roxy or bring both of them and listen to what they leave out when they’re alone.
+
+Miss a line? On an ordinary floor in the first two districts, open the map with **Tab**, then press **C** for the **Shift Log**. On a controller use **R3**, then **Y**. Read earlier entries with Left and Right. Solo pauses. Online, your partner can keep moving and taking damage closes the map.
+
+![Briggs punches a time card before the morning whistle](campanha/v0.33.0/Clock.png)
+
+### Listen for two knocks
+
+The freight car, a punch clock and a missing name connect the first ten floors. Briggs and Kain have new introductions, phase cuts, combat dialogue and closing scenes. Try visiting the Illegal Surgeon before you reach Ward Ten.
+
+![The freight gate opens onto the neon clinic district](campanha/v0.33.0/Admission.png)
+
+The industrial streets play **Five to Six**. Listen for a pair of steel knocks over a low, steady beat. **Aftercare** turns that rhythm into glassy bells under the neon. Briggs’ **Double Shift** and Kain’s **One Finger** each have four movements. The music follows the fight. You can spend a minute on a phase or break through in seconds and still hear the next change at the right moment.
+
+![Three images of Kain split across the visor as his fourth phase starts](campanha/v0.33.0/Split.png)
+
+### The player title screen
+
+![Daigo and Roxy frame the five choices on the player title screen](campanha/v0.33.0/Title.png)
+
+Choose **Play Solo** for the campaign or training. **Online Co-op** puts hosting and joining together. **Hero Files** opens the character records. **Settings** remembers volume, music, mute and fullscreen. **Quit** asks before closing.
+
+The public Windows build and the private development build share campaign saves and protocol 43. The development build retains Boss Trial and the labs. Developer shortcuts and trial rooms mentioned in older entries below apply to that build. Both editions can play the campaign and arena together on version **0.33.0**.
 
 ## The Perfect Student · 0.32.0
 
@@ -380,7 +412,7 @@ The [0.11.1 gameplay clip](previas/Briggs-0.11.1.mp4) shows selected attacks fro
 
 ## Balance Lab
 
-From the title screen, use **F2** or **X** on a controller. You can also launch the game with `-- --balance`. Tune 870 settings across both heroes, enemies, combat, tower rules and underground events. Weapon Forge controls the price, strike timing and both finish bonuses. Bounty Board has 27 controls covering Open Season, payouts, the perfect bonus, duo health and each target’s stats. Kain has 27 entries covering health, pace, damage, overloads and rescues. Select an enemy to change its stats. District 01 interpolates between the first and fourth floors. District 02 uses five independent profiles, increasing movement speed and shortening recovery as you climb. Choose **11 – 15** above the hero list to edit the six members of the Ivory Guard and Rei.
+From the private development title screen, use **F2** or **X** on a controller. You can also launch the game with `-- --balance`. Tune 870 settings across both heroes, enemies, combat, tower rules and underground events. Weapon Forge controls the price, strike timing and both finish bonuses. Bounty Board has 27 controls covering Open Season, payouts, the perfect bonus, duo health and each target’s stats. Kain has 27 entries covering health, pace, damage, overloads and rescues. Select an enemy to change its stats. District 01 interpolates between the first and fourth floors. District 02 uses five independent profiles, increasing movement speed and shortening recovery as you climb. Choose **11 – 15** above the hero list to edit the six members of the Ivory Guard and Rei.
 
 - Search across tabs and compare overrides with **Changes**. Select a value to enter a number. Durations use seconds and round to whole ticks at 60 Hz.
 - Choose **Save & close** to use your settings next time. Use **Copy** and **Paste** to exchange a JSON profile. In co-op the host sets the rules for the room. Guests keep their local profiles.
@@ -399,9 +431,9 @@ These are the default settings.
 
 Watch the enemy wind up. Ground warnings appear during the last 60% of the windup. A broken guard leaves a regular enemy stunned for one second, and the guard stays down. A regular dash takes 62 ticks to recharge at 60 ticks per second.
 
-Use version 0.32.0 on both PCs for protocol 42. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
+Use version 0.33.0 on both PCs for protocol 43. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
 
-In **Campaign**, the host can choose **Normal** or **One Revive** below **Host Co-op** with the mouse, F5 or R3. Normal gives each hero two revives by default. One Revive grants one per hero for the whole run. Check the lobby before confirming Ready. A reconnect keeps the current reserves, and a fresh run in the same room keeps the rule.
+In **Online Co-op**, the host can choose **Normal** or **One Revive** with the mouse, F5 or Y. In the development build, use F5 or R3 below **Host Co-op**. Normal gives each hero two revives by default. One Revive grants one per hero for the whole run. Check the lobby before confirming Ready. A reconnect keeps the current reserves, and a fresh run in the same room keeps the rule.
 
 The Balance Lab preview uses scripted input in Godot to change the magazine to five rounds, fire all five in the arena and fire again after reloading. The shorter magazine applies only to the demonstration.
 
