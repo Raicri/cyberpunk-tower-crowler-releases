@@ -1,12 +1,37 @@
 # CYBERPUNK TOWER CROWLER
 
-**0.34.0 · Godot 4.6.3 · Solo and two-player online co-op**
+**0.34.1 · Godot 4.6.3 · Solo and two-player online co-op**
 
 [**Download the Windows game without signing in**](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases/latest/download/Cyberpunk-Tower-Crowler-Windows.zip) · [All versions and patch notes](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases)
 
 The first link always downloads the latest public Windows release from GitHub. Extract both files into the same folder and run **Cyberpunk-Tower-Crowler.exe**. Both players need the same version for co-op.
 
 The [development archive](https://github.com/Raicri/cyberpunk-tower-crowler/releases) and game project remain private. Public release tags point to an empty Git history with no project files.
+
+## Second Heart · 0.34.1
+
+Daigo is out of revives. Roxy finds a Second Heart on the Black Market. This time she can buy it for him.
+
+### Bring your partner back
+
+![Roxy selects Daigo to return at full health with a Second Heart](campanha/v0.34.1/SecondHeart.png)
+
+When a **Second Heart** appears in your shop, choose who gets it before you pay the **350 Credits**. A living hero gets one spent revive back. A spectator returns to the fight beside the shop at full health with no spare revives. You can also buy a **Med Injector** or **Trauma Kit** for a living partner. A stolen item still goes to the thief.
+
+### Read the attack
+
+![The gold Wolf Rewind prompt replaces the Heavy meter in the Fight Club](campanha/v0.34.1/WolfRewind.png)
+
+- Crowds no longer shove an enemy across the room while it winds up or strikes. Charges and other deliberate movement still work.
+- **Blood Moon** follows the curve of the crescent all the way to its tips. An enemy touching the trailing edge can take a hit, even between frames. Each target still takes one hit per wave.
+- **Wolf Rewind** lights up on Daigo’s HUD after a Golden Dash. Tap right click or K, or use Y or LT on a controller. You have 1.5 seconds after the dash. An early tap during the dash also works while you hold quick attack.
+- **Oni** hearts stay on the ground for **4.5 seconds**, up from 2.5. Either player can collect one immediately.
+
+### Shorter encounters
+
+The six Bounty Board targets and the Editor in Dead Signal have about **15% less health**. Their attacks, rewards and special objectives are unchanged. Briggs, Kain, Rei and the Mammoth keep their health.
+
+Install **0.34.1** on both PCs for online play. This update uses protocol **45**.
 
 ## The Last Passenger · 0.34.0
 
@@ -459,7 +484,7 @@ These are the default settings.
 
 Watch the enemy wind up. Ground warnings appear during the last 60% of the windup. A broken guard leaves a regular enemy stunned for one second, and the guard stays down. A regular dash takes 62 ticks to recharge at 60 ticks per second.
 
-Use version 0.34.0 on both PCs for protocol 44. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
+Use version 0.34.1 on both PCs for protocol 45. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
 
 In **Online Co-op**, the host can choose **Normal** or **One Revive** with the mouse, F5 or Y. In the development build, use F5 or R3 below **Host Co-op**. Normal gives each hero two revives by default. One Revive grants one per hero for the whole run. Check the lobby before confirming Ready. A reconnect keeps the current reserves, and a fresh run in the same room keeps the rule.
 
