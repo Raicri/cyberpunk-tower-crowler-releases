@@ -1,12 +1,62 @@
 # CYBERPUNK TOWER CROWLER
 
-**0.31.0 · Godot 4.6.3 · Solo and two-player online co-op**
+**0.32.0 · Godot 4.6.3 · Solo and two-player online co-op**
 
 [**Download the Windows game without signing in**](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases/latest/download/Cyberpunk-Tower-Crowler-Windows.zip) · [All versions and patch notes](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases)
 
 The first link always downloads the latest public Windows release from GitHub. Extract both files into the same folder and run **Cyberpunk-Tower-Crowler.exe**. Both players need the same version for co-op.
 
 The [development archive](https://github.com/Raicri/cyberpunk-tower-crowler/releases) and game project remain private. Public release tags point to an empty Git history with no project files.
+
+## The Perfect Student · 0.32.0
+
+A golden line runs from Daigo to Roxy. Seven razor petals are coming back. You have two seconds to put Rei between you.
+
+The White Crane keeps **5,300 HP in solo** and **6,900 HP in co-op**. This time she studies how you fight.
+
+![Crimson Thread links Daigo to Roxy while Rei draws seven lanes across the garden](campanha/v0.32.0/Thread.png)
+
+### The Ceremony
+
+Red means move apart. Blue means close the distance. Gold means cut through Rei for 3% of her maximum health and a brief stagger. A solo fighter uses a lantern as the other end of the thread. Watch the arrows and the instruction over the arena.
+
+A quick parry can stop a cut. Catch the end of the string to leave Rei exposed. Blocking one laser or deflecting a drone only protects the hero who caught it.
+
+### The Moving Palace
+
+Rei drops a screen between the two fighters. One duels her, the other has a laser to dodge. Hit both seals to reunite early. Watch the passage in the screen to see when Rei will trade sides. If the screen has no room to form, both heroes stay where they are.
+
+![Rei takes on Daigo while Roxy dodges the laser on the far side of the screen](campanha/v0.32.0/Palace.png)
+
+The ordinary moving screens can return a beam to its source. Land two consecutive reflections on Rei for **Mirror Execution**, a 6% hit.
+
+### Broken Wings
+
+**Death Sentence** marks the target in black and the rescuer in white. Intercept the beam and parry to destroy the firing drone. A perfect intercept also hurts Rei. If the rescue fails, three follow-up shots can still be dodged. A lone fighter can deflect the shot themselves.
+
+![Roxy steps between the marked Daigo and a drone to intercept Death Sentence](campanha/v0.32.0/Sentence.png)
+
+**Betrayal** remembers the attacks you actually used. For four seconds a copy of Daigo hunts Roxy while a copy of Roxy fires at Daigo. Tell your partner if you just fired a charged shot.
+
+![Two gold holograms replay the party's attacks at the opposite hero](campanha/v0.32.0/Betrayal.png)
+
+### A Student’s Promise
+
+Rei remembers early parries, retreats and how closely the team fought. Look for an extended draw, a held swing, a closing cut, a circular sweep or a cleave aimed between the two heroes. During **Crossed Blades**, the second fighter can lead the phantom through Rei 0.7 seconds after the dash.
+
+![Rei sends her echo toward the other end of the Golden Dash](campanha/v0.32.0/Crossed.png)
+
+At **8% HP**, listen for five metallic beats. White allows a parry or a dodge. Red calls for a dodge. Wait for gold. Purple comes from the phantom. Defend all five and parry the last to break the katana. Missing a beat still leaves a path to victory.
+
+![The fourth cut of the Final Lesson comes from a violet phantom](campanha/v0.32.0/Lesson.png)
+
+Try **Boss Trial → 15 Rei** with F8 or RB. Press F7 to choose a build and F5 for unlimited revives. Both players need **0.32.0** for online play.
+
+### How much harder is she?
+
+We replayed the same 496 co-op arrivals with the highly accurate test pilots. They won **399 fights this time, down from 464**. When both heroes arrived alive, the win rate fell from **98.5% to 85.4%**. The typical winning fight took about 18 seconds longer.
+
+A separate pass with less consistent reactions gave Daigo **39.7%**, Roxy **37.9%** and co-op **51.8%**. A pair that loses a fighter permanently still faces 6,900 HP. The survivor gets the single-hero mechanics. These are automated playtests using skills, upgrades and remaining lives earned during the climb. Real players will have different timings and strategies.
 
 ## The Ivory Garden · 0.31.0
 
@@ -330,7 +380,7 @@ The [0.11.1 gameplay clip](previas/Briggs-0.11.1.mp4) shows selected attacks fro
 
 ## Balance Lab
 
-From the title screen, use **F2** or **X** on a controller. You can also launch the game with `-- --balance`. Tune 864 settings across both heroes, enemies, combat, tower rules and underground events. Weapon Forge controls the price, strike timing and both finish bonuses. Bounty Board has 27 controls covering Open Season, payouts, the perfect bonus, duo health and each target’s stats. Kain has 27 entries covering health, pace, damage, overloads and rescues. Select an enemy to change its stats. District 01 interpolates between the first and fourth floors. District 02 uses five independent profiles, increasing movement speed and shortening recovery as you climb. Choose **11 – 15** above the hero list to edit the six members of the Ivory Guard and Rei.
+From the title screen, use **F2** or **X** on a controller. You can also launch the game with `-- --balance`. Tune 870 settings across both heroes, enemies, combat, tower rules and underground events. Weapon Forge controls the price, strike timing and both finish bonuses. Bounty Board has 27 controls covering Open Season, payouts, the perfect bonus, duo health and each target’s stats. Kain has 27 entries covering health, pace, damage, overloads and rescues. Select an enemy to change its stats. District 01 interpolates between the first and fourth floors. District 02 uses five independent profiles, increasing movement speed and shortening recovery as you climb. Choose **11 – 15** above the hero list to edit the six members of the Ivory Guard and Rei.
 
 - Search across tabs and compare overrides with **Changes**. Select a value to enter a number. Durations use seconds and round to whole ticks at 60 Hz.
 - Choose **Save & close** to use your settings next time. Use **Copy** and **Paste** to exchange a JSON profile. In co-op the host sets the rules for the room. Guests keep their local profiles.
@@ -349,7 +399,7 @@ These are the default settings.
 
 Watch the enemy wind up. Ground warnings appear during the last 60% of the windup. A broken guard leaves a regular enemy stunned for one second, and the guard stays down. A regular dash takes 62 ticks to recharge at 60 ticks per second.
 
-Use version 0.31.0 on both PCs for protocol 41. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
+Use version 0.32.0 on both PCs for protocol 42. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
 
 In **Campaign**, the host can choose **Normal** or **One Revive** below **Host Co-op** with the mouse, F5 or R3. Normal gives each hero two revives by default. One Revive grants one per hero for the whole run. Check the lobby before confirming Ready. A reconnect keeps the current reserves, and a fresh run in the same room keeps the rule.
 
