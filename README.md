@@ -1,12 +1,40 @@
 # CYBERPUNK TOWER CROWLER
 
-**0.33.0 · Godot 4.6.3 · Solo and two-player online co-op**
+**0.34.0 · Godot 4.6.3 · Solo and two-player online co-op**
 
 [**Download the Windows game without signing in**](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases/latest/download/Cyberpunk-Tower-Crowler-Windows.zip) · [All versions and patch notes](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases)
 
 The first link always downloads the latest public Windows release from GitHub. Extract both files into the same folder and run **Cyberpunk-Tower-Crowler.exe**. Both players need the same version for co-op.
 
 The [development archive](https://github.com/Raicri/cyberpunk-tower-crowler/releases) and game project remain private. Public release tags point to an empty Git history with no project files.
+
+## The Last Passenger · 0.34.0
+
+The clock says 06:00. All seventeen workers have clocked out. A brass rail in the Ivory Garden is still ringing.
+
+![The freight gate in the Ivory Garden at six in the morning](campanha/v0.34.0/Gate.png)
+
+### Four floors above Ward Ten
+
+Wait at the landing on **11** to see where the last car stopped. On **12**, watch the relay while the crew talks. If either of you took a graft from Dr. Suture, listen for a different exchange. On **13**, Roxy gets a good look at the captain’s old haircut.
+
+![Two lights on the brass rail in the Imperial Sanctuary](campanha/v0.34.0/Rail.png)
+
+Keep a hand on the rail on **14**. If the reply sounds familiar, open the **Shift Log** and look back at the call panel on Floor 04. Use Tab then C, or R3 then Y on a controller. You can move straight through the district openings and catch up later.
+
+### A duel with Rei Arakawa
+
+![Rei takes the floor beneath a red sun](campanha/v0.34.0/Crane.png)
+
+Rei has something to tell you before the first fan lands. Watch her hands. The fight keeps its original timing, including the five beats of the Final Lesson. A perfect last parry changes what she says afterward.
+
+**Glass Garden** follows the streets. **White Wing** moves from plucked strings to clockwork percussion across the first three phases. The music drops away for the last lesson. A piano answers the silence in **Homeward**.
+
+### After the fight
+
+The campaign stays with the crew for one last scene on Floor 15. You can answer with a single press of light attack or just listen. Both players get a say, even if one is watching after losing their last life. The host can skip with Enter or A. Boss Trial keeps its short finish.
+
+Both Windows editions use protocol **44**. Update both PCs to **0.34.0** before joining a room.
 
 ## Last Car · 0.33.0
 
@@ -431,7 +459,7 @@ These are the default settings.
 
 Watch the enemy wind up. Ground warnings appear during the last 60% of the windup. A broken guard leaves a regular enemy stunned for one second, and the guard stays down. A regular dash takes 62 ticks to recharge at 60 ticks per second.
 
-Use version 0.33.0 on both PCs for protocol 43. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
+Use version 0.34.0 on both PCs for protocol 44. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
 
 In **Online Co-op**, the host can choose **Normal** or **One Revive** with the mouse, F5 or Y. In the development build, use F5 or R3 below **Host Co-op**. Normal gives each hero two revives by default. One Revive grants one per hero for the whole run. Check the lobby before confirming Ready. A reconnect keeps the current reserves, and a fresh run in the same room keeps the rule.
 
