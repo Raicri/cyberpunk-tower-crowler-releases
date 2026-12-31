@@ -1,12 +1,35 @@
 # CYBERPUNK TOWER CROWLER
 
-**0.34.2 · Godot 4.6.3 · Solo and two-player online co-op**
+**0.34.3 · Godot 4.6.3 · Solo and two-player online co-op**
 
 [**Download the Windows game without signing in**](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases/latest/download/Cyberpunk-Tower-Crowler-Windows.zip) · [All versions and patch notes](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases)
 
 The first link always downloads the latest public Windows release from GitHub. Extract both files into the same folder and run **Cyberpunk-Tower-Crowler.exe**. Both players need the same version for co-op.
 
 The [development archive](https://github.com/Raicri/cyberpunk-tower-crowler/releases) and game project remain private. Public release tags point to an empty Git history with no project files.
+
+## Footwork · 0.34.3
+
+When a sniper lines up a shot, keep swinging and step out of the beam. Daigo can now move his feet while the blade stays on target.
+
+### Stay in motion
+
+- Both heroes can steer as soon as dash protection ends. That gives you back **200 ms of movement** during recovery. You can also move as soon as the parry window closes. Attack timing, cooldowns and invulnerability stay the same.
+- **Daigo** can reposition during all three cuts and the heavy slash. He steps lightly during the windup and moves faster as he recovers. The sword keeps its original direction and forward step.
+- **Roxy** walks at one steady speed through a burst. She still slows down to charge plasma and cannot sprint while firing.
+- The left stick responds to smaller movements. The street camera keeps fractional movement between frames for a smoother pan.
+
+### Catch your breath in the lift
+
+The first trip up to a new street restores **50% of each living hero’s maximum health**, including the trips from Briggs to 06 and Kain to 11. The lift shows what you’ll recover. Arrive at **05, 10 or 15** with full HP. If you have zero spare revives, you also get **one**. A partner who is already spectating still needs a Second Heart.
+
+The lift uses your current maximum after implants and upgrades. You can’t repeat the heal by travelling back or reconnecting.
+
+### One more step out of the firing line
+
+Scope, the training Marksman and the Hound’s Kill Shot give you **100 ms more** between aim lock and impact. They stop tracking at the same time as before. After the Hound’s second click, his sight now stays on the actual shot line.
+
+Use **0.34.3** on both PCs for online play. This update uses protocol **47**.
 
 ## Bring Them Home · 0.34.2
 
@@ -514,7 +537,7 @@ These are the default settings.
 
 Watch the enemy wind up. Ground warnings appear during the last 60% of the windup. A broken guard leaves a regular enemy stunned for one second, and the guard stays down. A regular dash takes 62 ticks to recharge at 60 ticks per second.
 
-Use version 0.34.2 on both PCs for protocol 46. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
+Use version 0.34.3 on both PCs for protocol 47. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
 
 In **Online Co-op**, the host can choose **Normal** or **One Revive** with the mouse, F5 or Y. In the development build, use F5 or R3 below **Host Co-op**. Normal gives each hero two revives by default. One Revive grants one per hero for the whole run. Check the lobby before confirming Ready. A reconnect keeps the current reserves, and a fresh run in the same room keeps the rule.
 
