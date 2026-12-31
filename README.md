@@ -1,12 +1,18 @@
 # CYBERPUNK TOWER CROWLER
 
-**0.30.0 · Godot 4.6.3 · Solo and two-player online co-op**
+**0.30.1 · Godot 4.6.3 · Solo and two-player online co-op**
 
 [**Download the Windows game without signing in**](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases/latest/download/Cyberpunk-Tower-Crowler-Windows.zip) · [All versions and patch notes](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases)
 
-The first link always downloads the latest Windows release from GitHub. Extract both files into the same folder and run **Cyberpunk-Tower-Crowler.exe**. Both players need the same version for co-op.
+The first link always downloads the latest public Windows release from GitHub. Extract both files into the same folder and run **Cyberpunk-Tower-Crowler.exe**. Both players need the same version for co-op.
 
 The [development archive](https://github.com/Raicri/cyberpunk-tower-crowler/releases) and game project remain private. Public release tags point to an empty Git history with no project files.
+
+## Street health · 0.30.1
+
+Regular enemies and elites on floors **01–04** and **06–09** gain **80% HP in solo** and **20% HP in co-op** over their own 0.30.0 values. A floor 01 Razor now has 160 HP alone and 132 HP against a pair. Guard, damage and attack timing stay the same.
+
+Bosses, their helpers, event opponents and arena duelists keep their previous HP. In **Balance Lab → Tower → Street health**, you can change each mode independently. Set a multiplier to 100% to restore that mode's previous street health.
 
 ## Counterplay · Global balance
 
@@ -232,7 +238,7 @@ The [original concept film](previas/Kain/README.md) is archived with its scripte
 
 ## District 01
 
-On floors 01–04, Razor, Bulwark and Scope have 50% health, 60% guard and 3× damage relative to 0.17.0. On floor 04, a Bulwark can take down Roxy in three hits. See the [24 stat comparisons and simulated climbs](campanha/v0.17.1/README.md).
+On floors 01–04, Razor, Bulwark and Scope keep the 0.17.1 guard and damage changes. The 0.30.1 health multipliers apply after each mode calculates its base HP. On floor 04, a Bulwark can take down Roxy in three hits. See the [24 stat comparisons and simulated climbs](campanha/v0.17.1/README.md).
 
 Scope introduces the first fight in Rain Market. Watch for steam jets and live grates in Ice Plant. Paired presses join them at Mirage Hotel. At Cinder Yard the current can reverse, split or travel in from both ends.
 
@@ -280,7 +286,7 @@ The [0.11.1 gameplay clip](previas/Briggs-0.11.1.mp4) shows selected attacks fro
 
 ## Balance Lab
 
-From the title screen, use **F2** or **X** on a controller. You can also launch the game with `-- --balance`. Tune 745 settings across both heroes, enemies, combat, tower rules and underground events. Weapon Forge controls the price, strike timing and both finish bonuses. Bounty Board has 27 controls covering Open Season, payouts, the perfect bonus, duo health and each target’s stats. Kain has 27 entries covering health, pace, damage, overloads and rescues. Select an enemy to change its stats. District 01 interpolates between the first and fourth floors. District 02 uses five independent profiles, increasing movement speed and shortening recovery as you climb.
+From the title screen, use **F2** or **X** on a controller. You can also launch the game with `-- --balance`. Tune 747 settings across both heroes, enemies, combat, tower rules and underground events. Weapon Forge controls the price, strike timing and both finish bonuses. Bounty Board has 27 controls covering Open Season, payouts, the perfect bonus, duo health and each target’s stats. Kain has 27 entries covering health, pace, damage, overloads and rescues. Select an enemy to change its stats. District 01 interpolates between the first and fourth floors. District 02 uses five independent profiles, increasing movement speed and shortening recovery as you climb.
 
 - Search across tabs and compare overrides with **Changes**. Select a value to enter a number. Durations use seconds and round to whole ticks at 60 Hz.
 - Choose **Save & close** to use your settings next time. Use **Copy** and **Paste** to exchange a JSON profile. In co-op the host sets the rules for the room. Guests keep their local profiles.
@@ -299,7 +305,7 @@ These are the default settings.
 
 Watch the enemy wind up. Ground warnings appear during the last 60% of the windup. A broken guard leaves a regular enemy stunned for one second, and the guard stays down. A regular dash takes 62 ticks to recharge at 60 ticks per second.
 
-Use version 0.30.0 on both PCs for protocol 39. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
+Use version 0.30.1 on both PCs for protocol 40. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
 
 In **Campaign**, the host can choose **Normal** or **One Revive** below **Host Co-op** with the mouse, F5 or R3. Normal gives each hero two revives by default. One Revive grants one per hero for the whole run. Check the lobby before confirming Ready. A reconnect keeps the current reserves, and a fresh run in the same room keeps the rule.
 
