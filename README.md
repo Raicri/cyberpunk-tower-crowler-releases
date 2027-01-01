@@ -1,12 +1,41 @@
 # CYBERPUNK TOWER CROWLER
 
-**0.34.3 · Godot 4.6.3 · Solo and two-player online co-op**
+**0.34.4 · Godot 4.6.3 · Solo and two-player online co-op**
 
 [**Download the Windows game without signing in**](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases/latest/download/Cyberpunk-Tower-Crowler-Windows.zip) · [All versions and patch notes](https://github.com/Raicri/cyberpunk-tower-crowler-releases/releases)
 
 The first link always downloads the latest public Windows release from GitHub. Extract both files into the same folder and run **Cyberpunk-Tower-Crowler.exe**. Both players need the same version for co-op.
 
 The [development archive](https://github.com/Raicri/cyberpunk-tower-crowler/releases) and game project remain private. Public release tags point to an empty Git history with no project files.
+
+## The Telling Blade · 0.34.4
+
+Watch the hand that holds the weapon. Between Kain’s operating theatre and the Ivory Throne, eight opponents now move in ways that give away their next attack.
+
+![Rei Arakawa lowers her fans as she addresses Daigo and Roxy in the Ivory Throne](campanha/v0.34.4/White-Crane.png)
+
+### Kain · Floor 10
+
+Kain sets his feet and changes the lead blade between cuts. Each of his twelve moves has its own preparation, strike and recovery. The echoes follow his blade work, the claw holds the captured hero and his feet come down as the leap ends. Watch what happens to his posture when the implants fail.
+
+### The Ivory Guard · Floors 11–14
+
+| Opponent | What to watch |
+| --- | --- |
+| Talon | Two quick cuts, a long hold and a crossing finish. His counter is a single cut. |
+| Needle | The bow bends as she draws. Watch the second reach when the arrow comes back. |
+| Bastion | Both arms move the shields. Break his guard and you can see his fists. |
+| Origami | Her sleeves fall behind her hands as she directs the two paper cranes. |
+| Widow | She tucks her knees to leap. The six hooks open again before the second impact. |
+| Magistrate | He brings both hands to the sword, braces and commits to a long swing. |
+
+Each fighter has a separate stride, stagger and fall. The health bars leave space for the bow, scarf and highest paper crane.
+
+### Rei · Floor 15
+
+Rei’s fans open leaf by leaf. Her shoulders turn before the wings follow. The katana changes her stance, her footwork and the way she recovers after a missed swing. The new poses carry through the introduction, phase changes, echoes and all five beats of the Final Lesson.
+
+The game still checks hits and parries on the same frames. We replayed 174 solo and co-op campaigns with the same seeds and pilots. All 2,396 floor summaries matched the previous release. Both players should install **0.34.4** for matching animations. The network protocol remains **47**.
 
 ## Footwork · 0.34.3
 
@@ -537,7 +566,7 @@ These are the default settings.
 
 Watch the enemy wind up. Ground warnings appear during the last 60% of the windup. A broken guard leaves a regular enemy stunned for one second, and the guard stays down. A regular dash takes 62 ticks to recharge at 60 ticks per second.
 
-Use version 0.34.3 on both PCs for protocol 47. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
+Use version 0.34.4 on both PCs for protocol 47. By default in co-op, each hero deals 67% damage. The host chooses the game mode and the first hero. The guest takes the other hero. The menu pauses solo play. Online combat continues while the field guide is open.
 
 In **Online Co-op**, the host can choose **Normal** or **One Revive** with the mouse, F5 or Y. In the development build, use F5 or R3 below **Host Co-op**. Normal gives each hero two revives by default. One Revive grants one per hero for the whole run. Check the lobby before confirming Ready. A reconnect keeps the current reserves, and a fresh run in the same room keeps the rule.
 
